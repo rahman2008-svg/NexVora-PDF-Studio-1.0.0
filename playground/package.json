@@ -29,7 +29,7 @@
     "@pdfme/ui": "file:../packages/ui",
     "@sentry/react": "^11.11.0",
     "bwip-js": "^4.11.4",
-    "lucide-react": "^0.475.0",
+    "lucide-react": "^1.83.0",
     "monaco-editor": "^0.57.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
